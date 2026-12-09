@@ -4,8 +4,7 @@ export const SESSION_COOKIE = 'cliff_session';
 // Idle timeout: every authenticated request slides the token's exp forward by
 // this many seconds. The Set-Cookie itself has no Max-Age/Expires, so closing
 // the browser drops it regardless.
-export const SESSION_TTL_SECONDS = 60 * 30; // 30 minutes
-
+export const SESSION_TTL_SECONDS = 60 * 5; // 5 minutes
 const enc = new TextEncoder();
 
 function b64url(bytes: ArrayBuffer | Uint8Array): string {
